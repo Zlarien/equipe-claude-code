@@ -1,0 +1,15 @@
+{
+  "devise": "EUR",
+  "tva": 0,
+  "validite_jours": 30,
+  "offres": [
+    {
+      "id": "offre-1",
+      "nom": "[à remplir : nom de ton offre]",
+      "prix": null,
+      "unite": "forfait",
+      "inclus": [],
+      "delai": ""
+    }
+  ]
+}

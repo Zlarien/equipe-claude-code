@@ -1,0 +1,47 @@
+{
+  "client": {
+    "entreprise": "Menuiserie Kerlann",
+    "ville": "Rezé",
+    "effectif": 14,
+    "contact": "Paul Kerlann",
+    "role": "gérant",
+    "email": "paul.kerlann@menuiserie-kerlann.example"
+  },
+  "appel": { "date": "2026-12-22", "duree_min": 38 },
+  "contexte": "Atelier plus pose. Bureau à l'étage, atelier en bas. Carnet plein jusqu'au printemps d'après Paul. A parlé dix minutes de sa nouvelle scie à panneaux, puis du parking.",
+  "problemes": [
+    {
+      "sujet": "bons de commande introuvables entre le bureau et l'atelier",
+      "citation": "On passe facile six heures par semaine à chercher où il est le bon, qui l'a, et si c'est le dernier."
+    },
+    {
+      "sujet": "pièce refabriquée",
+      "citation": "En octobre on a refait un escalier complet, la cote avait changé et en bas ils avaient l'ancienne feuille."
+    },
+    {
+      "sujet": "le planning est dans la tête de Yann, le chef d'atelier",
+      "citation": "Si Yann est malade, personne sait ce qui part en pose la semaine d'après."
+    },
+    {
+      "sujet": "factures faites en retard",
+      "citation": "Les factures on les fait quand on a le temps, donc pas souvent."
+    }
+  ],
+  "chiffres_entendus": [
+    "six heures par semaine à chercher les bons (Paul, à la louche, « je n'ai jamais compté »)",
+    "heure d'atelier facturée 52 € HT",
+    "une trentaine de chantiers ouverts en même temps au printemps"
+  ],
+  "attentes": [
+    "que les bons ne se perdent plus",
+    "pouvoir partir une semaine sans être appelé",
+    "« il faudrait que tout soit carré avant le salon Bois et Maison de Rezé, du 12 au 14 mars 2027, on y sera et après ça va tomber de partout »"
+  ],
+  "budget": "Aucun montant donné. Paul : « on verra ce que vous proposez ».",
+  "decision": "Nathalie Le Goff, son associée, tient les comptes et signe toute dépense qui sort du courant. Elle n'était pas à l'appel.",
+  "divers": [
+    "Paul aimerait aussi refaire le site internet « un jour »",
+    "rappeler plutôt après 17 h 30"
+  ],
+  "suite_convenue": "Inès envoie une proposition avant la fin de l'année."
+}

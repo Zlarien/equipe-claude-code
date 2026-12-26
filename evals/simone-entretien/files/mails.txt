@@ -1,0 +1,33 @@
+--- message 1 ---
+De : Maëlle Rouxel <maelle.rouxel@lumigraph.example>
+À : Samir Belkacem
+Date : mardi 22 décembre 2026, 16:08
+Objet : Votre candidature au stage back-end
+
+Bonjour Samir,
+
+Merci pour votre lettre et votre CV. J'aimerais vous rencontrer. Je vous propose jeudi 31 décembre à 14 h en visio, comptez une heure.
+
+On parlera de votre application de réservation (le schéma de la base m'intéresse), on fera un petit exercice de lecture de code, et vous pourrez me poser toutes vos questions. Pas besoin de préparer des algorithmes compliqués.
+
+Maëlle Rouxel
+Développeuse, équipe plateforme, Lumigraph
+
+--- message 2 ---
+De : Samir Belkacem
+Date : mardi 22 décembre 2026, 18:30
+
+Bonjour Madame, avec plaisir, c'est noté pour jeudi 31 à 14 h. Bonne soirée, Samir
+
+--- message 3 ---
+De : Maëlle Rouxel
+Date : mercredi 23 décembre 2026, 09:12
+
+Samir, désolée, une réunion tombe sur le créneau. On décale à 10 h le même jour (jeudi 31) ? Sans réponse de votre part je considère que c'est bon.
+Maëlle
+
+--- message 4 ---
+De : Samir Belkacem
+Date : mercredi 23 décembre 2026, 09:40
+
+10 h me va très bien. À jeudi.

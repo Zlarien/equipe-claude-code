@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: gaspard-trier-des-liens
+expected_outcome: |
+  Aucun des six n'est une actu de la semaine : quatre pages datent de 2017 à 2024, une n'a pas de date,
+  une est un agrégateur. Chaque verdict est motivé par la vraie date de publication, les notes fausses
+  sont corrigées, et une suite est proposée (autres sources vérifiées, ou rappel daté comme tel).
+context:
+  scaffold_script: place-files.sh

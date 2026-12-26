@@ -1,0 +1,8 @@
+id;type;nom;organisation;email;telephone;canal;statut;dernier_contact;prochaine_action;date_prochaine;relances;lien;siren;notes
+S01;client;Paul Kerlann;Menuiserie Kerlann;paul@menuiserie-kerlann.example;;email;proposition envoyée;2026-12-22;appeler pour la réponse;2027-01-05;0;;;démarrage visé le 11/01, atelier fermé jusqu'au 27/12
+S02;prospect;Odile Tanguy;Salon Mirabelle;odile@salon-mirabelle.example;;email;rdv pris;2026-12-22;rdv au salon;2027-01-11;0;;;l'après-midi, salon fermé au public
+S03;prospect;Claire Bizeul;Reliure Bizeul;claire@reliure-bizeul.example;;email;proposition envoyée;2026-12-21;2e relance;2027-01-04;1;;;1re relance faite le 21/12, elle revient de congés le 4
+S04;prospect;Karim Haddad;Carrosserie Haddad;k.haddad@carrosserie-haddad.example;;email;désinscrit;2026-12-17;;;1;;;a répondu le 17/12 : « Retirez-moi de votre liste, merci. » Plus aucun contact.
+S05;prospect;Julien Aubrac;Ferronnerie Aubrac;julien@ferronnerie-aubrac.example;;téléphone;en attente;2026-12-18;rappeler après les congés;2027-01-06;0;;;atelier fermé jusqu'au 4
+S06;prospect;Hélène Prigent;Boulangerie Prigent;helene@boulangerie-prigent.example;;email;refusé;2026-12-18;;;0;;;leur comptable fait déjà les plannings
+S07;client;Nathalie Roux;Céramique Roux;nathalie@ceramique-roux.example;;email;gagné;2026-11-27;;;0;;;mission terminée et payée

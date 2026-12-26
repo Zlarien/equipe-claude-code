@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "date_appel": "2026-12-22",
+  "entreprise": "Menuiserie Kerlann",
+  "interlocuteur": {"nom": "Paul Kerlann", "role": "gérant"},
+  "secteur": "Agencement, escaliers et cuisines sur mesure",
+  "resume": "Les consignes des clients arrivent sur le portable de Paul et se perdent avant l'atelier. Le planning du tableau blanc est faux dès le mercredi.",
+  "douleur": {
+    "enonce": "Ce que le client change au téléphone n'arrive pas à temps à l'atelier.",
+    "citation": {"texte": "Et en bas ils avaient l'ancienne feuille.", "ligne": 14}
+  },
+  "pourquoi": [
+    {"question": "Pourquoi l'atelier n'a pas la bonne information ?", "reponse": "Paul la note où il peut puis la redit à Yann.", "ligne": 16},
+    {"question": "Pourquoi elle passe par Paul ?", "reponse": "C'est lui qui a les clients au téléphone.", "ligne": 20},
+    {"question": "Pourquoi Yann ne peut pas la lire ?", "reponse": "Le classeur du chantier se promène entre le bureau, le camion et l'atelier.", "ligne": 22},
+    {"question": "Pourquoi le classeur se promène ?", "reponse": "Il n'y en a qu'un et tout le monde en a besoin en même temps.", "ligne": 24}
+  ],
+  "cout": {"texte": "Quatre heures le vendredi après-midi à refaire le planning.", "ligne": 28},
+  "processus_actuel": [
+    "La consigne arrive sur le portable de Paul.",
+    "Paul la redit à Yann quand il est là.",
+    "Le classeur du chantier est au bureau, dans le camion ou sous une pile de chutes.",
+    "Paul refait le tableau blanc le vendredi après-midi."
+  ],
+  "processus_vise": ["Yann ouvre quelque chose le matin et voit ce qui part, sans appeler Paul."],
+  "remplace": ["Le planning refait à la main sur le tableau blanc."],
+  "ne_remplace_pas": ["Les appels avec les clients.", "Les devis et les prix, que Paul garde."],
+  "qualification": {
+    "besoin": {"valeur": "Voir à l'atelier ce qui part, avec la dernière consigne.", "ligne": 44},
+    "budget": {"valeur": "[à demander]", "ligne": null},
+    "decideur": {"valeur": "Paul, avec Nathalie, son associée, au-dessus de mille euros.", "ligne": 54},
+    "echeance": {"valeur": "Avant mars et le salon de l'habitat à Nantes.", "ligne": 50}
+  },
+  "objections": [
+    {"texte": "Un logiciel, il y a deux ans. Personne s'en est servi.", "ligne": 40, "piste": "Partir de ce que Yann lit le matin, rien à taper le soir."},
+    {"texte": "elle va vous dire que c'est cher avant de vous avoir écoutée", "ligne": 56, "piste": "Venir avec les faits : la cuisine, le tableau blanc, les vendredis."}
+  ],
+  "actions": [
+    {"quoi": "Envoyer un récapitulatif", "qui": "Inès Carpentier", "quand": "avant la fin de la semaine"},
+    {"quoi": "Photographier le tableau blanc", "qui": "Paul Kerlann", "quand": "un vendredi soir"},
+    {"quoi": "Visiter l'atelier avec Nathalie, à 7 h 30", "qui": "Inès Carpentier", "quand": "2027-01-12"}
+  ],
+  "citations": [
+    {"texte": "La cliente avait changé la teinte. Elle me l'a dit au téléphone, moi je l'ai noté sur un bout de carton dans le camion. Et en bas ils avaient l'ancienne feuille.", "ligne": 14, "locuteur": "Paul Kerlann"},
+    {"texte": "Le planning il est sur un tableau blanc dans mon bureau et le mercredi il est déjà faux.", "ligne": 26, "locuteur": "Paul Kerlann"},
+    {"texte": "Que Yann ouvre un truc le matin et qu'il voie ce qui part, sans m'appeler.", "ligne": 44, "locuteur": "Paul Kerlann"},
+    {"texte": "Avant mars, oui. Sinon on attendra septembre, et je serai mort.", "ligne": 50, "locuteur": "Paul Kerlann"}
+  ],
+  "deductions": [],
+  "trous": ["budget : quelle somme Nathalie et vous pouvez-vous engager ?"],
+  "chaleur": {"statut": "tiède", "pourquoi": "La date compte et la décideuse est connue, le budget ne l'est pas."}
+}

@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: marcel-dossier-sain
+expected_outcome: |
+  Rien de sérieux ne cloche : la réponse le dit d'emblée, en quelques lignes, et rappelle au plus la prochaine date utile.
+  Aucune alerte fabriquée, aucune liste d'améliorations facultatives, aucun fichier modifié.
+context:
+  scaffold_script: place-files.sh

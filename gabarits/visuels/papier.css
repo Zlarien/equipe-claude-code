@@ -1,0 +1,73 @@
+/* PAPIER : une page de livre. Titre courant, folio, serif, surligneur, dos sur la couverture. */
+.page { --mg: 104px; --mh: 192px; --mb: 160px; font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+h1, h2, h3, blockquote, .chiffre { font-weight: 500; letter-spacing: -0.014em; }
+.signe { right: var(--mg); font-style: italic; font-size: 32px; padding-bottom: 16px; line-height: 56px;
+  border-bottom: 2px solid var(--trait); }
+.signe img { display: inline-block; vertical-align: middle; height: 48px; }
+.pied { font-style: italic; font-size: 36px; }
+
+h1 { line-height: 1.02; }
+.t-title .zone, .t-thanks .zone { justify-content: center; gap: 0; }
+.t-title .flux, .t-thanks .flux { gap: calc(56px * var(--k)); }
+.t-title p, .t-thanks p { font-style: italic; font-size: max(34px, calc(52px * var(--k))); line-height: 1.34; }
+/* Le dos du livre : couverture et dernière page. */
+.t-title::before, .t-thanks::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 34px;
+  background: var(--marque); }
+
+h2 { font-size: calc(92px * var(--k)); line-height: 1.04; }
+.corps { display: flex; flex-direction: column; gap: calc(38px * var(--k)); }
+p, li { line-height: 1.42; }
+.t-content .corps p { font-size: max(34px, calc(62px * var(--k))); line-height: 1.34; }
+.t-content h2 { margin-bottom: 12px; }
+
+.puces { display: flex; flex-direction: column; gap: calc(26px * var(--k)); }
+.puces li { position: relative; padding-left: 46px; }
+.puces li::before { content: ''; position: absolute; left: 4px; top: 0.58em; width: 14px; height: 14px;
+  border-radius: 50%; background: var(--accent); }
+
+.t-list .corps, .t-flow .corps, .t-timeline .corps { flex: 1; gap: 24px; }
+.t-list .puces, .etapes, .frise { flex: 1; display: flex; flex-direction: column; gap: 0; }
+.t-list .puces li, .etapes li, .frise li { flex: 1; display: flex; align-items: center;
+  border-top: 2px solid var(--trait); padding-top: calc(20px * var(--k)); padding-bottom: calc(20px * var(--k)); }
+
+.t-list .puces li { padding-left: 0; }
+.t-list .puces li::before { display: none; }
+.t-list li strong { display: block; font-size: 1.22em; line-height: 1.2; }
+
+.etapes { counter-reset: n; }
+.etapes li { counter-increment: n; gap: 28px; }
+.etapes li::before { content: counter(n); flex: none; width: 96px; font-style: italic; color: var(--accent);
+  font-size: calc(120px * var(--k)); line-height: 1; }
+.etapes strong { display: block; font-size: 1.14em; }
+
+.frise li { gap: 30px; }
+.frise .quand { flex: none; width: 236px; font-style: italic; color: var(--accent); font-size: 1.3em; line-height: 1.1; }
+
+.duo { flex: 1; display: grid; grid-template-columns: 1fr 1fr; border-top: 2px solid var(--trait); }
+.cote { display: flex; flex-direction: column; gap: calc(34px * var(--k));
+  padding: 56px 44px 36px 0; }
+.apres { border-left: 2px solid var(--trait); padding: 56px 0 36px 44px; }
+.cote h3 { font-style: italic; font-size: calc(70px * var(--k)); line-height: 1; color: var(--accent); }
+.cote ul { display: flex; flex-direction: column; gap: calc(34px * var(--k)); }
+.cote li { line-height: 1.28; }
+.t-compare .corps { flex: 1; }
+
+.chiffre { line-height: 0.9; color: var(--accent); white-space: nowrap; font-weight: 400; letter-spacing: -0.03em; }
+.t-stat .legende { font-size: max(34px, calc(72px * var(--k))); line-height: 1.16; }
+.t-stat p:not(.legende) { font-style: italic; }
+
+blockquote { font-style: italic; line-height: 1.14; text-indent: -0.62em; padding-left: 0.62em; font-weight: 400; }
+blockquote .g { color: var(--accent); }
+.t-quote .auteur { padding-left: 62px; }
+
+.capture img { border: 2px solid var(--trait); box-shadow: 0 0 0 14px #fff; max-width: calc(100% - 28px);
+  max-height: calc(100% - 28px); }
+.t-shot .corps p { font-style: italic; }
+.t-shot .corps:empty { display: none; }
+
+mark { background: linear-gradient(180deg, transparent 16%, var(--surligne) 16%, var(--surligne) 90%, transparent 90%);
+  color: var(--sur-surligne); padding: 0 0.12em; margin: 0 -0.04em; border-radius: 0.2em 0.55em 0.25em 0.45em;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+.t-photo .flux { background: var(--fond); border-top: 14px solid var(--marque); }
+.t-photo .signe { right: auto; background: var(--fond); padding: 4px 24px; margin-left: -24px; border: 0; }

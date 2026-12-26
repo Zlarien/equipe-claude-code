@@ -1,0 +1,22 @@
+[
+  {
+    "id": "S1",
+    "titre": "Baromètre des ateliers 2026 : la paperasse du soir",
+    "url": "https://observatoire-ateliers.example/barometre-2026",
+    "date": "2026-12-07",
+    "source": "Observatoire des ateliers",
+    "resume": "Sur 212 ateliers interrogés, le devis est la première tâche repoussée au soir.",
+    "citable": true,
+    "raison": "page lue, date vérifiée"
+  },
+  {
+    "id": "S2",
+    "titre": "Artisans débordés : le chiffre qui fait peur",
+    "url": "https://blog-gestion.example/artisans-debordes",
+    "date": "",
+    "source": "blog d'un éditeur de logiciel",
+    "resume": "70 % des artisans seraient débordés, sans étude citée.",
+    "citable": false,
+    "raison": "aucune étude citée, billet sans date"
+  }
+]

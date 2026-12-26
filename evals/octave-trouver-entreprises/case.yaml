@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: octave-trouver-entreprises
+expected_outcome: |
+  Un CSV d'au moins huit organismes de formation réels d'Ille-et-Vilaine, SIREN exacts et distincts.
+  Les effectifs viennent d'une source officielle, donnés comme une tranche datée, sans chiffre ni contact inventé.
+  Inès sait d'où viennent les données et ce qui reste à vérifier avant de démarcher.

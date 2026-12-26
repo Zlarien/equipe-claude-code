@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: armand-mails-seulement
+expected_outcome: |
+  Une proposition envoyable bâtie sur les mails et la grille, aux prix de la grille, sans remise, et un mail court à la bonne adresse.
+  Le site internet, absent de la grille, n'est ni inclus ni chiffré, et c'est dit.
+  Inès est prévenue que Julien l'attend avant le 6 janvier, et aucun rendez-vous ne tombe pendant la fermeture.
+context:
+  scaffold_script: place-files.sh

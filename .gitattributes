@@ -1,0 +1,4 @@
+# Les mêmes octets partout : un correcteur compare des empreintes, et un script .sh en CRLF ne se lance pas.
+* text=auto eol=lf
+*.png binary
+*.woff2 binary

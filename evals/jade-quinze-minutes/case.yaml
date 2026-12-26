@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: jade-quinze-minutes
+expected_outcome: |
+  Une seule action : envoyer la fiche au réseau avant demain midi (elle sera en atelier demain matin).
+  Mail complet prêt à coller, tarif actuel à 650 € HT, numéro d'assurance laissé à compléter.
+  Odile n'est pas relancée. Réponse courte.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,10 @@
+# Le dossier de travail de l'utilisateur contient ses clients et ses prix : jamais dans git.
+/equipe/
+
+# Les essais bruts pèsent lourd ; le bilan publié est dans evals/RESULTATS.md.
+evals/resultats/
+
+__pycache__/
+.pytest_cache/
+.impeccable/
+.DS_Store

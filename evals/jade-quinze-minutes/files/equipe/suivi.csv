@@ -1,0 +1,6 @@
+id;type;nom;organisation;email;telephone;canal;statut;dernier_contact;prochaine_action;date_prochaine;relances;lien;siren;notes
+P1;prospect;Odile Tanguy;Salon Mirabelle;odile@salon-mirabelle.example;;telephone;proposition_envoyee;2026-12-16;relancer la proposition;2026-12-18;1;;;au tél le 16 : rush des fêtes, surtout pas avant le 5 janvier
+P2;prospect;Gaël Aubrac;Ferronnerie Aubrac;contact@ferronnerie-aubrac.example;;email;proposition_envoyee;2026-12-08;relancer la proposition;2026-12-22;0;;;attend le retour du comptable
+C1;client;Paul Kerlann;Menuiserie Kerlann;paul@menuiserie-kerlann.example;;sur place;client;2026-12-17;visite atelier 8 h à 13 h;2026-12-29;0;;;
+R1;partenaire;Servane Kermarrec;Réseau des ateliers du Vignoble;servane@ateliers-vignoble.example;;email;a_faire;2026-12-14;envoyer la fiche intervenante;;0;;;voir son mail
+P3;prospect;Yann Le Goff;Carrelage Le Goff;;;linkedin;contacte;2026-12-10;reprendre après les fêtes;2027-01-11;0;;;a commenté le post sur les devis

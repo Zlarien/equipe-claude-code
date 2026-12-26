@@ -1,0 +1,71 @@
+/* ENCRE : fond d'encre, une seule couleur vive, chiffres monumentaux, jauge de lecture. */
+.page { --mg: 84px; font-family: 'Archivo', sans-serif; }
+h1, h2, h3, .chiffre { font-weight: 850; font-stretch: 72%; letter-spacing: -0.006em; word-spacing: 0.08em; }
+li strong, .quand { word-spacing: 0.06em; }
+.signe { font-weight: 600; font-stretch: 110%; font-size: 28px; }
+.pied { display: none; }
+.jauge { display: flex; position: absolute; left: var(--mg); right: var(--mg); bottom: 76px; gap: 10px; }
+.jauge i { flex: 1; height: 8px; background: var(--trait); }
+.jauge i.lu { background: var(--accent); }
+/* Le filet de marque, à la couleur exacte. */
+.page::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 18px; background: var(--marque); }
+
+h1 { line-height: 0.94; color: var(--accent); }
+.t-title p, .t-thanks p { font-size: max(34px, calc(48px * var(--k))); max-width: 840px; }
+.t-title .zone, .t-thanks .zone { bottom: 176px; }
+
+h2 { font-size: calc(124px * var(--k)); line-height: 0.96; }
+.corps { display: flex; flex-direction: column; gap: calc(38px * var(--k)); }
+.t-content .corps p { font-size: max(34px, calc(62px * var(--k))); line-height: 1.28; }
+
+.puces { display: flex; flex-direction: column; gap: calc(30px * var(--k)); }
+.puces li { position: relative; padding-left: 58px; }
+.puces li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 30px; height: 10px; background: var(--accent); }
+
+.t-list .corps, .t-flow .corps, .t-timeline .corps { flex: 1; gap: 24px; }
+.t-list .puces, .etapes, .frise { flex: 1; display: flex; flex-direction: column; gap: 0; }
+.t-list .puces li, .etapes li, .frise li { flex: 1; display: flex; align-items: center;
+  border-top: 2px solid var(--trait); padding-top: calc(16px * var(--k)); padding-bottom: calc(16px * var(--k)); }
+.t-list .puces li { padding-left: 0; }
+.t-list .puces li::before { display: none; }
+.t-list li strong { display: block; color: var(--accent); font-weight: 850; font-stretch: 72%; font-size: 1.6em; line-height: 1.05; }
+
+.etapes { counter-reset: n; }
+.etapes li { counter-increment: n; gap: 40px; }
+.etapes li::before { content: counter(n); flex: none; width: 126px; color: var(--accent); font-weight: 900;
+  font-stretch: 62%; font-size: calc(216px * var(--k)); line-height: 0.76; }
+.etapes strong { display: block; font-size: 1.18em; }
+
+.frise li { gap: 34px; }
+.frise .quand { flex: none; width: 270px; color: var(--accent); font-weight: 900; font-stretch: 62%;
+  font-size: 1.9em; line-height: 0.95; }
+
+.duo { flex: 1; display: flex; flex-direction: column; gap: 24px; }
+.cote { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 22px;
+  padding: calc(26px * var(--k)) 44px; border: 3px solid var(--trait); }
+.apres { background: var(--accent); border-color: var(--accent); color: var(--sur-accent); }
+.cote h3 { font-size: calc(72px * var(--k)); line-height: 1; }
+.cote ul { gap: calc(12px * var(--k)); }
+.cote li { padding-top: 2px; padding-bottom: 2px; font-size: max(34px, calc(48px * var(--k))); line-height: 1.24; }
+.apres li::before { background: var(--sur-accent); }
+.t-compare .corps { flex: 1; }
+
+.chiffre { line-height: 0.78; color: var(--accent); white-space: nowrap; font-weight: 900; font-stretch: 62%;
+  letter-spacing: -0.015em; }
+.t-stat .flux { gap: calc(64px * var(--k)); }
+.t-stat .legende { font-size: max(34px, calc(62px * var(--k))); line-height: 1.18; font-weight: 600; font-stretch: 90%; }
+
+blockquote { font-weight: 700; font-stretch: 82%; line-height: 1.1; }
+blockquote .g { color: var(--accent); }
+.t-quote .auteur { font-weight: 400; }
+
+.capture img { border: 3px solid var(--trait); }
+.t-shot .corps:empty { display: none; }
+
+mark { color: var(--accent); }
+h1 mark { color: var(--encre); }
+.apres mark { color: var(--sur-accent); text-decoration: underline; text-decoration-thickness: 0.1em; }
+
+.t-photo .flux { background: var(--fond); padding-bottom: 160px; }
+.t-photo h1 { font-size: calc(140px * var(--k)); line-height: 0.94; }
+.t-photo .signe { background: var(--fond); padding: 8px 24px; left: 0; padding-left: var(--mg); }

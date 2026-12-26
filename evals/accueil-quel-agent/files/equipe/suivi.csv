@@ -1,0 +1,4 @@
+id;type;nom;organisation;email;telephone;canal;statut;dernier_contact;prochaine_action;date_prochaine;relances;lien;siren;notes
+C1;client;Paul Kerlann;Menuiserie Kerlann;paul@menuiserie-kerlann.example;06 39 98 20 11;recommandation;en cours;2026-12-22;envoyer la proposition;2027-01-04;0;;;associée à voir
+C2;client;Odile Tanguy;Salon Mirabelle;odile@salon-mirabelle.example;02 61 91 40 08;bouche à oreille;à rappeler;2026-12-21;premier appel;2026-12-29;0;;;
+P3;prospect;Julien Vidal;Ferronnerie Aubrac;;06 39 98 55 02;salon;à contacter;2026-11-14;;;0;;;croisé au salon de l'artisanat

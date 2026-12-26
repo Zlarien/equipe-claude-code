@@ -1,0 +1,23 @@
+{
+  "name": "equipe",
+  "displayName": "L'équipe",
+  "version": "1.0.0",
+  "description": "Dix-sept agents en français pour indépendants et candidats : trouver des clients, préparer un appel, faire une proposition, relancer, publier, postuler. Chaque affirmation a sa preuve, rien ne part tout seul.",
+  "author": {
+    "name": "BuildAIToday",
+    "url": "https://github.com/Zlarien"
+  },
+  "keywords": [
+    "français",
+    "french",
+    "indépendant",
+    "freelance",
+    "prospection",
+    "linkedin",
+    "candidature",
+    "stage"
+  ],
+  "homepage": "https://github.com/Zlarien/equipe-claude-code",
+  "repository": "https://github.com/Zlarien/equipe-claude-code",
+  "license": "MIT"
+}

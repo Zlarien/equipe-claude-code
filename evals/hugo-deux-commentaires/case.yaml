@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: hugo-deux-commentaires
+expected_outcome: |
+  Deux commentaires courts, à angles vraiment différents, qui ajoutent une idée ou une question précise (par exemple : la date promise sans regarder la charge,
+  l'architecte et le client qui poussent au oui), sans compliment, sans résumé du post, sans vécu inventé ni confidence de client, sans publicité.
+context:
+  scaffold_script: place-files.sh

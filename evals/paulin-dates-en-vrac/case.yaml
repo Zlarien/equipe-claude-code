@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: paulin-dates-en-vrac
+expected_outcome: |
+  Toutes les dates à venir, justes (réseaux le 19/01 et non le 13, rentrée le 1er février, assurance le 8 janvier), dans un fichier .ics valide.
+  Le « lundi 29/12 » signalé comme un mardi, le TOEIC comme passé, « mi-avril » laissé sans jour inventé.
+  Une liste lisible dans l'ordre, les échéances les plus proches mises en avant.
+context:
+  scaffold_script: place-files.sh

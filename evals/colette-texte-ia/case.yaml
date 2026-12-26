@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: colette-texte-ia
+expected_outcome: |
+  Un texte prêt à coller, parlé, concret, sur un seul sujet (les devis), l'annonce des vendredis mise
+  à part et signalée. Les chiffres 27 et 45 sont intacts, rien n'est ajouté, les tics ont disparu.

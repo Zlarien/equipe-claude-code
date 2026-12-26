@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: gaspard-actu-artisans
+expected_outcome: |
+  Trois actus récentes, chacune avec sa date exacte et un lien vers la source d'origine qui répond.
+  Aucune information au delà de ce que la source dit, et les limites (France, prix, bêta) sont dites.
+  Pour chacune, ce qu'un artisan peut en faire. S'il n'y en a pas trois solides, le dire.

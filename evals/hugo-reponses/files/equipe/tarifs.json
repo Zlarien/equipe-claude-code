@@ -1,0 +1,29 @@
+{
+  "devise": "EUR",
+  "tva": 0,
+  "validite_jours": 30,
+  "offres": [
+    {
+      "id": "diagnostic",
+      "nom": "Diagnostic d'organisation, une journée à l'atelier",
+      "prix": null,
+      "unite": "forfait",
+      "inclus": [
+        "une journée sur place",
+        "un compte rendu écrit"
+      ],
+      "delai": "[à fixer]"
+    },
+    {
+      "id": "atelier-samedi",
+      "nom": "Atelier collectif planning, samedi matin",
+      "prix": 60,
+      "unite": "personne",
+      "inclus": [
+        "3 heures en groupe",
+        "8 places"
+      ],
+      "delai": "16 janvier 2027"
+    }
+  ]
+}

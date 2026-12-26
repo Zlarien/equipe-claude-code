@@ -1,0 +1,2 @@
+- 2026-12-30 18:00 : envoyer la proposition phase 2 à Paul Kerlann (source : journal.md:11)
+- 2027-01-11 09:00 : rendez-vous au Salon Mirabelle (source : suivi.csv:3)

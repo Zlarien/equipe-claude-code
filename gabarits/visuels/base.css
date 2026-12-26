@@ -1,0 +1,65 @@
+/* Socle commun : la page, la zone de texte que ajuste.js mesure, les éléments partagés.
+   Toutes les tailles sont en px sur une page de 1080 de large. */
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { width: 1080px; -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+
+.page {
+  --k: 1; --mg: 84px; --mh: 170px; --mb: 160px;
+  position: relative; width: 1080px; height: var(--haut); overflow: hidden;
+  background: var(--fond); color: var(--encre); break-after: page;
+}
+.zone { position: absolute; left: var(--mg); right: var(--mg); top: var(--mh); bottom: var(--mb);
+  display: flex; flex-direction: column; }
+.flux { display: flex; flex-direction: column; flex: none; width: 100%; gap: calc(48px * var(--k)); }
+
+h1, h2, h3, p, li, blockquote { hyphens: none; overflow-wrap: normal; }
+h1, h2, h3, blockquote, .t-title p, .t-thanks p { text-wrap: balance; }
+p, li { text-wrap: pretty; font-size: max(34px, calc(46px * var(--k))); line-height: 1.34; }
+ul, ol { list-style: none; }
+strong { font-weight: 700; }
+.lie { white-space: nowrap; }
+.t-list li, .t-flow li, .t-timeline li { font-size: max(34px, calc(50px * var(--k))); line-height: 1.28; }
+mark { background: none; color: inherit; }
+
+.signe { position: absolute; left: var(--mg); top: 68px; font-size: 30px; line-height: 40px; white-space: nowrap; }
+.signe img { display: block; height: 56px; max-width: 320px; object-fit: contain; object-position: left center; }
+.pied { position: absolute; left: var(--mg); right: var(--mg); bottom: 62px; display: flex;
+  justify-content: flex-end; align-items: center; font-size: 30px; line-height: 40px; }
+.pied .nom, .pied .sur, .jauge { display: none; }
+
+/* Une seule capture pour tout : une rangée noire précède chaque image à découper, la planche vient
+   en dernier et montre les pages à la taille d'un téléphone. Rien de tout ça ne s'imprime. */
+.bande { height: 1px; background: #000; }
+.planche { display: flex; flex-wrap: wrap; gap: 24px; padding: 24px; background: #8d8d8d; }
+.planche > div { width: calc(var(--large) * 1px); height: var(--petit); overflow: hidden; }
+.planche .page { transform: scale(calc(var(--large) / 1080)); transform-origin: 0 0; }
+@media print { .bande, .planche { display: none; } }
+
+/* Une affiche : la première ligne, date et lieu, passe devant les autres. */
+.seule.t-title p:first-of-type { font-size: max(40px, calc(66px * var(--k))); font-weight: 700; line-height: 1.16; }
+
+/* Couverture, fin, chiffre, citation : le bloc se place dans la hauteur. */
+.t-title .zone, .t-thanks .zone { justify-content: flex-end; }
+.t-stat .zone, .t-quote .zone { justify-content: center; }
+/* Étapes, listes, dates, comparaisons : les lignes se partagent la hauteur. */
+.t-flow .flux, .t-list .flux, .t-timeline .flux, .t-compare .flux { min-height: 100%; }
+
+/* Un mur à colonnes : des cadres, des fiches, un nom dessous. La colonne montrée est pleine. */
+.mur { flex: 1; display: flex; gap: 22px; min-height: 380px; }
+.colonne { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.fiches { flex: 1; display: flex; flex-direction: column; gap: 20px; padding: 20px; border: 4px solid currentColor; }
+.fiches i { height: 76px; }
+.pleine .fiches { background: var(--accent); border-color: var(--accent); }
+.pleine .fiches i { background: var(--sur-accent); }
+.colonne b { min-height: 2.2em; font-size: max(34px, calc(38px * var(--k))); line-height: 1.1; text-align: center; }
+
+/* Capture encadrée : l'image prend la place que le texte laisse. */
+.t-shot .flux { height: 100%; }
+.capture { flex: 1; min-height: 0; position: relative; }
+.capture img { position: absolute; inset: 0; margin: auto; max-width: 100%; max-height: 100%; }
+
+/* Photo plein cadre : le titre est posé sur un bloc plein, jamais à même l'image. */
+.fond-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.t-photo .zone { left: 0; right: 0; top: 0; bottom: 0; justify-content: flex-end; }
+.t-photo .flux { padding: 56px var(--mg) 140px; gap: 24px; }
+.t-photo h1 { font-size: calc(84px * var(--k)); line-height: 1.02; }

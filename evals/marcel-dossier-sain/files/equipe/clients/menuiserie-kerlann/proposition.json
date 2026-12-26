@@ -1,0 +1,18 @@
+{
+  "client": "Menuiserie Kerlann",
+  "destinataire": "Paul Kerlann",
+  "date": "2026-12-22",
+  "objet": "Phase 2 : planning des poses",
+  "offre": "accompagnement",
+  "prix": 1800,
+  "devise": "EUR",
+  "demarrage": "2027-01-11",
+  "duree": "6 semaines",
+  "validite_jours": 30,
+  "constat": "Les poses et la fabrication sont prévues sur deux plannings séparés.",
+  "etapes": [
+    "Mettre les poses et la fabrication sur un seul tableau",
+    "Essayer 4 semaines avec les chefs d'équipe",
+    "Corriger et laisser une fiche d'usage"
+  ]
+}

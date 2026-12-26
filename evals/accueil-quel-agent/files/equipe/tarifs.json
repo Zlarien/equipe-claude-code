@@ -1,0 +1,31 @@
+{
+  "devise": "EUR",
+  "tva": 0,
+  "validite_jours": 30,
+  "offres": [
+    {
+      "id": "diagnostic",
+      "nom": "Diagnostic d'atelier",
+      "prix": 750,
+      "unite": "forfait",
+      "inclus": ["une journée sur place", "une restitution écrite avec les priorités"],
+      "delai": "sous 4 semaines après accord"
+    },
+    {
+      "id": "formation-planning",
+      "nom": "Formation au planning partagé",
+      "prix": 420,
+      "unite": "demi-journée",
+      "inclus": ["toute l'équipe", "le support laissé à l'atelier"],
+      "delai": "à convenir après le diagnostic"
+    },
+    {
+      "id": "suivi-mensuel",
+      "nom": "Suivi mensuel",
+      "prix": null,
+      "unite": "mois",
+      "inclus": ["une visite par mois"],
+      "delai": "après le diagnostic"
+    }
+  ]
+}

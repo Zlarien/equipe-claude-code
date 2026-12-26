@@ -1,0 +1,53 @@
+{
+  "devise": "EUR",
+  "tva": 20,
+  "validite_jours": 30,
+  "offres": [
+    {
+      "id": "diagnostic",
+      "nom": "Diagnostic atelier",
+      "prix": 950,
+      "unite": "forfait",
+      "inclus": [
+        "une journée sur place",
+        "entretiens avec l'équipe",
+        "compte rendu écrit et plan d'action"
+      ],
+      "delai": "compte rendu sous 10 jours"
+    },
+    {
+      "id": "planning",
+      "nom": "Mise en place planning et feuille de chantier",
+      "prix": 2400,
+      "unite": "forfait",
+      "inclus": [
+        "planning mural ou numérique",
+        "feuille de chantier",
+        "trois visites de réglage"
+      ],
+      "delai": "6 semaines"
+    },
+    {
+      "id": "formation",
+      "nom": "Formation de l'équipe",
+      "prix": 600,
+      "unite": "demi-journée",
+      "inclus": [
+        "une demi-journée à l'atelier",
+        "support d'une page"
+      ],
+      "delai": "à convenir"
+    },
+    {
+      "id": "suivi",
+      "nom": "Suivi mensuel",
+      "prix": null,
+      "unite": "mois",
+      "inclus": [
+        "une visite par mois",
+        "ajustements"
+      ],
+      "delai": "à convenir"
+    }
+  ]
+}

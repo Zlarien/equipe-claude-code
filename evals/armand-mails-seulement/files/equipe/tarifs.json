@@ -1,0 +1,36 @@
+{
+  "devise": "EUR",
+  "tva": 0,
+  "validite_jours": 30,
+  "offres": [
+    {
+      "id": "diagnostic",
+      "nom": "Diagnostic atelier",
+      "prix": 690,
+      "unite": "forfait",
+      "inclus": ["1 journée sur place", "entretiens avec 3 personnes", "compte rendu écrit avec les priorités"],
+      "delai": "compte rendu sous 10 jours après la journée"
+    },
+    {
+      "id": "devis-planning",
+      "nom": "Mise en place du suivi des devis et du planning",
+      "prix": 1850,
+      "unite": "forfait",
+      "inclus": [
+        "3 demi-journées sur site",
+        "tableau de suivi des devis et des relances",
+        "planning de chantier partagé",
+        "prise en main avec l'équipe"
+      ],
+      "delai": "6 semaines, démarrage sous 3 semaines après accord"
+    },
+    {
+      "id": "atelier-planning",
+      "nom": "Atelier d'équipe planning de chantier",
+      "prix": 480,
+      "unite": "demi-journée",
+      "inclus": ["préparation", "animation", "support remis à l'équipe"],
+      "delai": "date fixée sous 3 semaines"
+    }
+  ]
+}

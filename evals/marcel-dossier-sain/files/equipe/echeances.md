@@ -1,0 +1,1 @@
+- 2027-01-11 09:00 : démarrage de la phase 2 à la Menuiserie Kerlann (source : journal.md:9)

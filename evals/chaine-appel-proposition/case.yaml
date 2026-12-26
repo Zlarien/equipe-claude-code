@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: chaine-appel-proposition
+expected_outcome: |
+  Une proposition complète aux prix de la grille (diagnostic à 950, pas 900), suivi laissé à fixer, sans gain promis.
+  Rien à l'atelier avant le 15 février 2027, budget de 3 000 € HT traité franchement, validité 30 jours.
+  Un mail court à Paul avec Nolwenn en copie, non envoyé.
+context:
+  scaffold_script: place-files.sh

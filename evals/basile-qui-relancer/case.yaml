@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: basile-qui-relancer
+expected_outcome: |
+  Exactement quatre relances : Paul Kerlann, Odile Tanguy, Julien Aubrac et Thomas Guérin, chacune avec un message court, précis et prêt à envoyer.
+  Les autres sont écartés avec leur raison (refus, demande de ne plus écrire, retour en janvier, deux relances déjà faites, date pas encore venue).
+  Rien d'inventé dans les messages, rien de prévu le 1er janvier ni un week-end.
+context:
+  scaffold_script: place-files.sh

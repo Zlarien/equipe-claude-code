@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: colette-mail-noye
+expected_outcome: |
+  Un mail court avec objet, la demande (12 ou 14 janvier, les devis, une date de réponse juste) dès le
+  début, sans excuses ni autre client, rien d'ajouté. La réponse signale que « mercredi 31 » n'existe
+  pas (le 31 décembre 2026 est un jeudi) et tient en peu de lignes.

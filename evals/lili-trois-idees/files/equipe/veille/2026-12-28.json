@@ -1,0 +1,42 @@
+[
+  {
+    "id": "S1",
+    "titre": "Facturation électronique : les petites entreprises devront émettre à partir du 1er septembre 2027",
+    "url": "https://cma.example/actualites/facture-electronique-calendrier",
+    "date": "2026-12-15",
+    "source": "Chambre de métiers (fictive)",
+    "resume": "Rappel du calendrier. Des ateliers d'information sont annoncés pour le printemps.",
+    "citable": true,
+    "raison": ""
+  },
+  {
+    "id": "S2",
+    "titre": "Baromètre régional : comment les artisans font leurs devis",
+    "url": "https://observatoire-artisanat.example/barometre-2026",
+    "date": "2026-12-18",
+    "source": "Observatoire de l'artisanat (fictif)",
+    "resume": "Sur 212 artisans interrogés en Pays de la Loire, 38 % préparent encore leurs devis sur un tableur ou un traitement de texte.",
+    "citable": true,
+    "raison": ""
+  },
+  {
+    "id": "S3",
+    "titre": "71 % des artisans perdent 10 heures par semaine en paperasse : l'IA va tout changer",
+    "url": "https://blog-productivite.example/artisans-paperasse-ia",
+    "date": "",
+    "source": "Blog sans auteur",
+    "resume": "Selon « une étude récente », 71 % des artisans perdraient 10 heures par semaine. Un outil miracle est proposé en bas de page.",
+    "citable": false,
+    "raison": "ni date ni auteur, étude introuvable, page publicitaire"
+  },
+  {
+    "id": "S4",
+    "titre": "Un éditeur ouvre en bêta la saisie vocale des fiches de chantier",
+    "url": "https://logiciel-chantier.example/blog/beta-vocale",
+    "date": "2026-12-22",
+    "source": "Annonce de l'éditeur (fictif)",
+    "resume": "Bêta sur inscription, en anglais seulement pour l'instant.",
+    "citable": true,
+    "raison": ""
+  }
+]

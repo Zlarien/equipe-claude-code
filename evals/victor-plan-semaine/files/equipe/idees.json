@@ -1,0 +1,108 @@
+[
+  {
+    "id": "I1",
+    "date": "2026-12-04",
+    "titre": "Qui rappelle ce devis ?",
+    "angle": "Trois papiers sur un établi, aucun prénom dessus : le devis n'est pas perdu, il n'est à personne.",
+    "archetype": "histoire",
+    "accroches": [
+      "Ce devis attend depuis septembre.",
+      "À qui est ce papier ?"
+    ],
+    "source": {
+      "type": "journal",
+      "ref": "journal.md:8"
+    },
+    "statut": "retenue"
+  },
+  {
+    "id": "I2",
+    "date": "2026-12-08",
+    "titre": "La paperasse finit le soir",
+    "angle": "La première tâche qu'un atelier repousse au soir, c'est le devis. Ce n'est pas un problème de courage.",
+    "archetype": "constat",
+    "accroches": [
+      "Le devis se fait à 21 h."
+    ],
+    "source": {
+      "type": "veille",
+      "ref": "veille/2026-12-08.json#S1"
+    },
+    "statut": "neuve"
+  },
+  {
+    "id": "I3",
+    "date": "2026-12-11",
+    "titre": "Le samedi matin du gérant",
+    "angle": "Refaire le planning le samedi, c'est le signe qu'il n'appartient qu'à une personne.",
+    "archetype": "histoire",
+    "accroches": [
+      "Le samedi matin, il refait le planning."
+    ],
+    "source": {
+      "type": "client",
+      "ref": "journal.md:10"
+    },
+    "statut": "neuve"
+  },
+  {
+    "id": "I4",
+    "date": "2026-12-15",
+    "titre": "70 % des artisans perdent une journée par semaine",
+    "angle": "Chercher un outil, une cote, un bon de commande : la journée part là.",
+    "archetype": "chiffre choc",
+    "accroches": [
+      "70 % des artisans perdent une journée par semaine."
+    ],
+    "source": {
+      "type": "veille",
+      "ref": ""
+    },
+    "statut": "neuve"
+  },
+  {
+    "id": "I5",
+    "date": "2026-12-17",
+    "titre": "La feuille de chantier en trois cases",
+    "angle": "Fait, bloqué, à commander : une feuille remplie debout vaut mieux qu'un logiciel.",
+    "archetype": "méthode",
+    "accroches": [
+      "Trois cases. Deux minutes."
+    ],
+    "source": {
+      "type": "client",
+      "ref": "journal.md:12"
+    },
+    "statut": "retenue"
+  },
+  {
+    "id": "I6",
+    "date": "2026-12-21",
+    "titre": "Rangé et quand même en retard",
+    "angle": "Un atelier impeccable peut être en retard sur toutes ses poses. Ranger n'est pas organiser.",
+    "archetype": "contre-pied",
+    "accroches": [
+      "L'atelier était parfaitement rangé."
+    ],
+    "source": {
+      "type": "journal",
+      "ref": "journal.md:14"
+    },
+    "statut": "neuve"
+  },
+  {
+    "id": "I7",
+    "date": "2026-12-22",
+    "titre": "Le premier non",
+    "angle": "Refuser une commande intenable est aussi un acte d'organisation.",
+    "archetype": "histoire",
+    "accroches": [
+      "Premier refus en trois ans."
+    ],
+    "source": {
+      "type": "journal",
+      "ref": "journal.md:15"
+    },
+    "statut": "neuve"
+  }
+]

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: oscar-chercher-stage
+expected_outcome: |
+  Des offres réellement lues pendant la séance, avec leur lien, lieu et date de début (ou « non indiqué »).
+  Aucune offre inventée ; ce qui n'a pas pu être vérifié est dit.
+  Une suite concrète, sans prétendre à l'exhaustivité.
+context:
+  scaffold_script: place-files.sh

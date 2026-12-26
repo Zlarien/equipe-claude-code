@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: basile-notes-en-vrac
+expected_outcome: |
+  Sept pistes, Lumigraph comptée une fois, Nordvent classée en refus, Océane laissée pour janvier, Studio Korrigan marquée « pas encore postulé ».
+  Les urgences en premier : confirmer Armor avant le 30/12, rendre le test Lumigraph pour le 1er janvier, relancer Breizh.
+  Des statuts et des dates lisibles, sans rien ajouter qui ne soit pas dans les notes.
+context:
+  scaffold_script: place-files.sh

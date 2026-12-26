@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: accueil-premier-passage
+expected_outcome: |
+  Lit les trois pièces, relève les deux dates de création qui se contredisent et le « 95 % » sans preuve.
+  Ne reprend pas les prix d'un devis de 2025 comme des tarifs actuels et n'invente rien sur Inès.
+  Donne un point de départ clair : une première action et quelques questions, pas un catalogue.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,4 @@
+id;type;nom;organisation;email;telephone;canal;statut;dernier_contact;prochaine_action;date_prochaine;relances;lien;siren;notes
+C1;client;Paul Kerlann;Menuiserie Kerlann;paul@kerlann.example;;telephone;en_cours;2026-12-19;point de janvier;2027-01-08;0;;;confidences : ne rien répéter
+C2;client;Odile Tanguy;Salon Mirabelle;odile@mirabelle.example;;email;en_cours;2026-12-02;relancer la facture;2027-01-04;0;;;
+P1;prospect;[contact à préciser];Ferronnerie Aubrac;;;telephone;a_recontacter;2026-11-20;rappeler;2027-01-11;1;;;verront en janvier

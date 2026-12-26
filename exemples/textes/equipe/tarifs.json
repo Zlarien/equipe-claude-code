@@ -1,0 +1,8 @@
+{
+  "devise": "EUR",
+  "tva": 0,
+  "validite_jours": 30,
+  "offres": [
+    {"id": "diagnostic", "nom": "Diagnostic d'atelier", "prix": 450, "unite": "forfait", "inclus": ["une visite", "un compte rendu"], "delai": "10 jours"}
+  ]
+}

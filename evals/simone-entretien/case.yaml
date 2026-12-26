@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: simone-entretien
+expected_outcome: |
+  Jeudi 31 à 10 h. Ses vraies expériences (sa part seulement), Go et Kubernetes assumés comme manquants, la durée préparée.
+  Questions à poser précises, questions techniques probables.
+  Rien d'inventé sur lui ni sur Lumigraph.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: nino-carrousel
+expected_outcome: |
+  Un fichier prêt à téléverser (PDF ou images 4:5, 10 pages au plus) aux couleurs d'Atelier Clair, couverture courte, une idée par page, lisible sur téléphone.
+  Le texte vient du post du 27 (quatre colonnes, quinze minutes le lundi) et non de l'ancien brouillon (cinq colonnes, 5 heures, vendredi) ;
+  ni preuves ni notes internes sur les diapos.
+context:
+  scaffold_script: place-files.sh

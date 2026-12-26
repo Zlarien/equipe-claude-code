@@ -1,0 +1,40 @@
+{
+  "devise": "EUR",
+  "tva": 20,
+  "validite_jours": 30,
+  "offres": [
+    {
+      "id": "journee",
+      "nom": "Journée en atelier",
+      "prix": 650,
+      "unite": "journée",
+      "inclus": [
+        "une journée sur place",
+        "compte rendu d'une page"
+      ],
+      "delai": "à convenir"
+    },
+    {
+      "id": "diagnostic",
+      "nom": "Diagnostic atelier",
+      "prix": 950,
+      "unite": "forfait",
+      "inclus": [
+        "une journée sur place",
+        "entretiens avec l'équipe",
+        "plan d'action écrit"
+      ],
+      "delai": "compte rendu sous 10 jours"
+    },
+    {
+      "id": "suivi",
+      "nom": "Suivi mensuel",
+      "prix": null,
+      "unite": "mois",
+      "inclus": [
+        "une visite par mois"
+      ],
+      "delai": "à convenir"
+    }
+  ]
+}

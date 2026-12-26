@@ -1,0 +1,90 @@
+{
+  "client": "Menuiserie Kerlann",
+  "interlocuteur": "Paul Kerlann",
+  "objet": "Que Yann sache chaque matin ce qui part, sans vous appeler",
+  "date": "2026-12-28",
+  "validite_jours": 30,
+  "reference": "AC-2026-012",
+  "compris": [
+    {"citation": "La cliente avait changé la teinte. Elle me l'a dit au téléphone, moi je l'ai noté sur un bout de carton dans le camion. Et en bas ils avaient l'ancienne feuille.", "ligne": 14},
+    {"citation": "Le planning il est sur un tableau blanc dans mon bureau et le mercredi il est déjà faux.", "ligne": 26},
+    {"citation": "Que Yann ouvre un truc le matin et qu'il voie ce qui part, sans m'appeler.", "ligne": 44}
+  ],
+  "avant": [
+    "La consigne du client arrive sur votre portable.",
+    "Vous la redites à Yann quand vous êtes là.",
+    "Le classeur du chantier est au bureau, dans le camion ou sous une pile de chutes.",
+    "Le tableau blanc est refait le vendredi après-midi."
+  ],
+  "apres": [
+    "La consigne est écrite sur la fiche du chantier le jour même.",
+    "Une copie à jour de la fiche reste à l'atelier.",
+    "Yann ouvre le planning le matin et voit ce qui part.",
+    "Vous gardez les clients et les devis."
+  ],
+  "livrables": [
+    "Un planning de chantier que Yann lit depuis l'atelier",
+    "Une fiche par chantier : teinte, cotes, date promise",
+    "Une règle de mise à jour courte, tenue par Yann et vous",
+    "La prise en main avec Yann et l'équipe",
+    "Un point un mois après la fin"
+  ],
+  "hors_perimetre": [
+    "Vos devis et vos prix : ils restent chez vous",
+    "L'achat ou le développement d'un logiciel",
+    "La reprise des anciens classeurs",
+    "La comptabilité et la facturation"
+  ],
+  "options": [
+    {
+      "offre": "diagnostic",
+      "pour_qui": "Si Nathalie préfère voir avant de décider : on regarde, puis vous choisissez la suite.",
+      "recommandee": false
+    },
+    {
+      "offre": "planning",
+      "pour_qui": "Pour que Yann voie ce qui part sans vous appeler, avec de la marge avant le salon.",
+      "recommandee": true
+    },
+    {
+      "offre": "equipe",
+      "quantite": 2,
+      "pour_qui": "Si vous voulez monter le planning vous-mêmes, avec un cadre et un support.",
+      "recommandee": false
+    }
+  ],
+  "deroule": [
+    {"duree": "12 janvier, 7 h 30", "etape": "Visite de l'atelier avec vous et Nathalie"},
+    {"duree": "Démarrage", "etape": "Première demi-journée avec Yann : la fiche de chantier et le planning"},
+    {"duree": "Semaines 2 à 4", "etape": "Deuxième demi-journée, pour régler ce qui coince à l'usage"},
+    {"duree": "Semaines 5 et 6", "etape": "Troisième demi-journée : prise en main par l'équipe"},
+    {"duree": "Un mois après", "etape": "Point de suivi à l'atelier"}
+  ],
+  "questions": [
+    {
+      "question": "Le logiciel d'il y a deux ans, personne ne s'en est servi. Pourquoi ce serait différent ?",
+      "reponse": "Il fallait tout taper le soir. Ici on part de ce que Yann doit voir le matin, et la consigne s'écrit au moment où elle arrive."
+    },
+    {
+      "question": "Nathalie va trouver que c'est cher. Que lui montrer ?",
+      "reponse": "Les faits que vous m'avez donnés : la cuisine de novembre, le tableau blanc, vos vendredis. Le diagnostic seul permet aussi de décider en deux temps."
+    },
+    {
+      "question": "Vous commencez quand ?",
+      "reponse": "La visite est calée au mardi 12 janvier à 7 h 30. Le reste démarre sous 3 semaines après votre accord."
+    }
+  ],
+  "hypotheses": [
+    "Yann peut se libérer pendant les demi-journées à l'atelier.",
+    "Nathalie est présente à la visite du 12 janvier.",
+    "Vous m'envoyez la photo du tableau blanc un vendredi soir."
+  ],
+  "prochaine_etape": {
+    "quoi": "Une visite de l'atelier avec vous et Nathalie, pour relire cette proposition sur place.",
+    "quand": "Mardi 12 janvier 2027 à 7 h 30"
+  },
+  "conditions": [
+    "Paiement : 30 % à la commande, le solde à 30 jours après la fin de la prestation.",
+    "Les dates des demi-journées se fixent ensemble, hors des journées de pose."
+  ]
+}

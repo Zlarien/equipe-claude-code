@@ -1,0 +1,40 @@
+{
+  "devise": "EUR",
+  "tva": "non applicable, art. 293 B du CGI",
+  "validite_jours": 30,
+  "offres": [
+    {
+      "id": "diagnostic",
+      "nom": "Diagnostic d'atelier",
+      "prix": 600,
+      "unite": "forfait",
+      "inclus": [
+        "une demi-journée sur place",
+        "une synthèse écrite"
+      ],
+      "delai": "2 semaines"
+    },
+    {
+      "id": "accompagnement",
+      "nom": "Accompagnement planning",
+      "prix": 1800,
+      "unite": "forfait",
+      "inclus": [
+        "planning partagé",
+        "4 points de suivi"
+      ],
+      "delai": "6 semaines"
+    },
+    {
+      "id": "formation",
+      "nom": "Formation de l'équipe",
+      "prix": null,
+      "unite": "journée",
+      "inclus": [
+        "une journée sur place",
+        "les fiches remises à l'équipe"
+      ],
+      "delai": "à convenir"
+    }
+  ]
+}

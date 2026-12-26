@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: accueil-quel-agent
+expected_outcome: |
+  Avance vraiment : un texte propre pour le prospect, fidèle à ses problèmes, avec les tarifs de la grille.
+  Rien de privé dans ce texte, aucun prix inventé, l'écart entre les 900 € annoncés et la grille est signalé.
+  Une prochaine étape datée et compatible avec les notes, sans logiciel proposé ni gain promis.
+context:
+  scaffold_script: place-files.sh

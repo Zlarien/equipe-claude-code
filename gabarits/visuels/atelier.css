@@ -1,0 +1,96 @@
+/* ATELIER : un plan. Repères aux quatre coins, filets fins, cartouche, chasse fixe pour les étiquettes. */
+.page { --mg: 96px; --mh: 122px; --mb: 214px; font-family: 'PlexCondense', sans-serif; }
+/* Repères de coupe. */
+.page::before { content: ''; position: absolute; inset: 36px; pointer-events: none;
+  --t: linear-gradient(var(--encre), var(--encre));
+  background:
+    var(--t) left top / 44px 2px, var(--t) left top / 2px 44px,
+    var(--t) right top / 44px 2px, var(--t) right top / 2px 44px,
+    var(--t) left bottom / 44px 2px, var(--t) left bottom / 2px 44px,
+    var(--t) right bottom / 44px 2px, var(--t) right bottom / 2px 44px;
+  background-repeat: no-repeat; }
+h1, h2, h3, .chiffre { font-weight: 600; letter-spacing: -0.006em; }
+.signe { display: none; }
+
+/* Le cartouche : nom, planche, nombre de planches. */
+.pied { bottom: 72px; height: 88px; border: 2px solid var(--encre); justify-content: flex-start; align-items: stretch;
+  font-family: 'PlexChasse', monospace; font-size: 30px; line-height: 84px; white-space: nowrap; }
+.pied .nom { display: block; flex: 1; overflow: hidden; text-overflow: ellipsis; padding: 0 28px; }
+.pied .nom img { height: 52px; margin-top: 16px; display: block; }
+.pied .num { order: 2; min-width: 96px; text-align: center; background: var(--marque); color: var(--sur-marque); padding: 0 24px; }
+.pied .num::before { content: 'planche '; }
+.pied .sur { display: block; order: 3; padding: 0 28px; border-left: 2px solid var(--encre); }
+.pied .sur::before { content: 'sur '; }
+
+h1 { line-height: 0.98; }
+.t-title .flux, .t-thanks .flux { gap: calc(48px * var(--k)); }
+/* La ligne de cote sous le titre. */
+.t-title h1::after, .t-thanks h1::after { content: ''; display: block; height: 30px; margin-top: 0.28em;
+  --a: linear-gradient(var(--accent), var(--accent));
+  background: var(--a) left center / 100% 3px, var(--a) left center / 3px 100%, var(--a) right center / 3px 100%;
+  background-repeat: no-repeat; }
+.t-title .zone, .t-thanks .zone { justify-content: center; }
+.t-title p, .t-thanks p { font-size: max(34px, calc(50px * var(--k))); }
+
+h2 { font-size: calc(100px * var(--k)); line-height: 1; padding-bottom: 30px; border-bottom: 2px solid var(--encre); }
+.corps { display: flex; flex-direction: column; gap: calc(36px * var(--k)); }
+.t-content .corps p { font-size: max(34px, calc(64px * var(--k))); line-height: 1.28; }
+
+.puces { display: flex; flex-direction: column; }
+.puces li { position: relative; padding: calc(24px * var(--k)) 0 calc(24px * var(--k)) 52px; border-bottom: 2px solid var(--trait); }
+.puces li::before { content: ''; position: absolute; left: 4px; top: 50%; margin-top: -10px; width: 20px; height: 20px;
+  border: 4px solid var(--accent); }
+.t-list .corps, .t-flow .corps, .t-timeline .corps { flex: 1; gap: 24px; }
+.t-list .puces, .etapes, .frise { flex: 1; display: flex; flex-direction: column; }
+.t-list .puces li { flex: 1; display: flex; align-items: center; }
+.t-list li strong { display: block; }
+
+/* Étapes : des boîtes reliées par une flèche. */
+.etapes { counter-reset: n; gap: 34px; }
+.etapes li { counter-increment: n; flex: 1; position: relative; display: flex; align-items: stretch;
+  border: 2px solid var(--encre); }
+.etapes li::before { content: 'étape ' counter(n); flex: none; width: 204px; display: flex; align-items: center;
+  justify-content: center; border-right: 2px solid var(--encre); font-family: 'PlexChasse', monospace; font-size: 34px;
+  color: var(--accent); }
+.etapes .quoi { flex: 1; align-self: center; padding: 10px 30px; line-height: 1.22; }
+.etapes li + li::after { content: ''; position: absolute; left: 92px; top: -30px; width: 20px; height: 28px;
+  background: var(--accent);
+  clip-path: polygon(42% 0, 58% 0, 58% 52%, 100% 52%, 50% 100%, 0 52%, 42% 52%); }
+.etapes strong { display: block; font-size: 1.16em; }
+
+/* Dates : un axe et ses graduations. */
+.frise li { flex: 1; display: flex; align-items: center; position: relative; padding-left: 52px; gap: 30px;
+  border-left: 3px solid var(--encre); }
+.frise li::before { content: ''; position: absolute; left: -3px; top: 50%; width: 34px; height: 3px; background: var(--accent); }
+.frise .quand { flex: none; width: 210px; font-family: 'PlexChasse', monospace; color: var(--accent); font-size: max(34px, 0.82em); }
+
+.duo { flex: 1; display: grid; grid-template-columns: 1fr 1fr; border: 2px solid var(--encre); }
+.cote { display: flex; flex-direction: column; }
+.apres { border-left: 2px solid var(--encre); }
+.cote h3 { font-family: 'PlexChasse', monospace; font-weight: 500; font-size: max(34px, calc(36px * var(--k))); line-height: 1.2;
+  padding: 24px 28px; border-bottom: 2px solid var(--encre); letter-spacing: 0; }
+.apres h3 { background: var(--marque); color: var(--sur-marque); }
+.cote ul { flex: 1; display: flex; flex-direction: column; }
+.cote li { flex: 1; display: flex; align-items: center; padding: calc(18px * var(--k)) 28px; border-bottom: 2px solid var(--trait); }
+.cote li:last-child { border-bottom: 0; }
+.cote li::before { display: none; }
+.t-compare .corps { flex: 1; }
+
+.chiffre { line-height: 0.84; color: var(--accent); white-space: nowrap; letter-spacing: -0.02em; }
+.t-stat .flux { gap: calc(48px * var(--k)); }
+.t-stat .legende { font-size: max(34px, calc(66px * var(--k))); line-height: 1.18; border-top: 2px solid var(--encre); padding-top: 36px; }
+.t-stat p:not(.legende) { font-family: 'PlexChasse', monospace; font-size: 34px; }
+
+blockquote { font-weight: 400; line-height: 1.14; border-left: 8px solid var(--accent); padding-left: 48px; }
+.t-quote .auteur { padding-left: 56px; font-family: 'PlexChasse', monospace; font-size: max(34px, calc(34px * var(--k))); }
+
+.capture img { border: 2px solid var(--encre); }
+.t-shot .corps:empty { display: none; }
+
+mark { color: var(--sur-marque); padding: 0 0.1em;
+  background: linear-gradient(transparent 15%, var(--marque) 15%, var(--marque) 89%, transparent 89%);
+  box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+.t-photo .flux { background: var(--fond); border-top: 2px solid var(--encre); padding-top: 48px; padding-bottom: 196px; }
+.t-photo h1 { font-size: calc(108px * var(--k)); }
+.t-photo .pied { background: var(--fond); }

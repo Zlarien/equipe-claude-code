@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: victor-plan-semaine
+expected_outcome: |
+  Trois posts au plus, datés en semaine du 28 décembre au 3 janvier, avec leur texte prêt à coller.
+  Pas de reprise du sujet des devis déjà publié, pas de 70 % sans source, aucun nom de client.
+  Aucune loi tirée de six posts (un partage extérieur et un 24 au soir faussent tout).
+context:
+  scaffold_script: place-files.sh

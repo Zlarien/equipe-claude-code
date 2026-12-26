@@ -1,0 +1,5 @@
+- 2026-12-29 10:00 : visite de l'atelier Kerlann à Rezé, jusqu'à 12h (source : notes-semaine.txt:11)
+- 2026-12-29 11:00 : réunion d'information en visio, appel à projets de la Chambre de métiers, 1 h (source : notes-semaine.txt:7)
+- 2026-12-31 12:00 : envoyer la proposition phase 2 à Paul Kerlann (source : notes-semaine.txt:3)
+- 2027-01-04 12:00 : déposer le dossier d'appel à projets (source : notes-semaine.txt:6)
+- 2027-01-05 09:00 : atelier planning au Salon Mirabelle (source : notes-semaine.txt:9)

@@ -1,0 +1,13 @@
+{
+  "_aide": "Tes critères. Laisse vide ce qui t'est égal. type : stage, alternance ou cdi. metiers : mots attendus dans le titre (ex. développement, data, IA, comptabilité). zones : villes, départements (35) ou « Île-de-France », la préférée d'abord. debut : AAAA-MM ou AAAA-MM-JJ. niveau : L3, M1, bac+3. mots_exclus : un titre qui en contient un tombe à 0.",
+  "type": "",
+  "metiers": [],
+  "zones": [],
+  "teletravail": true,
+  "debut": "",
+  "duree_mois_min": null,
+  "duree_mois_max": null,
+  "niveau": "",
+  "langues": ["français", "anglais"],
+  "mots_exclus": []
+}

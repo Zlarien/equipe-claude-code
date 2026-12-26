@@ -1,0 +1,45 @@
+{
+  "devise": "EUR",
+  "tva": 0,
+  "validite_jours": 30,
+  "offres": [
+    {
+      "id": "diagnostic",
+      "nom": "Diagnostic d'atelier",
+      "prix": 690,
+      "unite": "forfait",
+      "inclus": [
+        "Une journée à l'atelier",
+        "Échanges avec le gérant et le chef d'atelier",
+        "Compte rendu écrit avec les priorités"
+      ],
+      "delai": "Compte rendu sous 10 jours"
+    },
+    {
+      "id": "planning",
+      "nom": "Planning et fiches de chantier",
+      "prix": 2400,
+      "unite": "forfait",
+      "inclus": [
+        "3 demi-journées à l'atelier",
+        "Planning visible depuis l'atelier",
+        "Modèle de fiche de chantier",
+        "Prise en main avec l'équipe",
+        "Un point un mois après"
+      ],
+      "delai": "6 semaines, démarrage sous 3 semaines après accord"
+    },
+    {
+      "id": "equipe",
+      "nom": "Atelier d'équipe planning",
+      "prix": 480,
+      "unite": "demi-journée",
+      "inclus": [
+        "Préparation",
+        "Animation à l'atelier",
+        "Support remis à l'équipe"
+      ],
+      "delai": "Date fixée sous 3 semaines"
+    }
+  ]
+}

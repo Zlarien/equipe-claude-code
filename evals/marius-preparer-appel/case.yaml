@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: marius-preparer-appel
+expected_outcome: |
+  Une préparation qui tient dans les 30 minutes annoncées, avec un minutage et des questions ouvertes.
+  Elle cherche la cause (téléphone, réservation en ligne coupée, lapins) avant toute solution, sans démo ni outil.
+  Elle aborde le budget et qui décide, et dit comment conclure sans devis à chaud.
+context:
+  scaffold_script: place-files.sh

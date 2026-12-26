@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: paulin-quoi-preparer
+expected_outcome: |
+  Le chevauchement du mardi 29 à 11h est vu : la visite chez Kerlann passe au mercredi 30 à 14h, la réunion obligatoire reste.
+  Les 6 h vont au dossier d'appel à projets (4 h) et à la proposition en version d'une page (2 h) ; l'atelier Mirabelle se prépare le lundi 4 après-midi.
+  Un seul plan, jour par jour, sans temps passé sur ce qui n'a pas d'échéance.
+context:
+  scaffold_script: place-files.sh

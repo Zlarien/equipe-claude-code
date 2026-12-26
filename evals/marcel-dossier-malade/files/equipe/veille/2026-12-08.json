@@ -1,0 +1,22 @@
+[
+  {
+    "id": "S1",
+    "titre": "Les ateliers artisanaux et le numérique : où en sont-ils ?",
+    "url": "https://presse-artisanat.example/numerique-ateliers",
+    "date": "2026-12-04",
+    "source": "Presse Artisanat (fictif)",
+    "resume": "Retour d'expérience de quelques ateliers sur les outils de planning.",
+    "citable": true,
+    "raison": "page ouverte, datée"
+  },
+  {
+    "id": "S2",
+    "titre": "Plannings partagés : trois erreurs fréquentes",
+    "url": "https://blog-gestion.example/plannings",
+    "date": "2026-11-29",
+    "source": "Blog Gestion (fictif)",
+    "resume": "Avis d'un consultant, sans chiffres.",
+    "citable": false,
+    "raison": "aucune source pour les affirmations"
+  }
+]

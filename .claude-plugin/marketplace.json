@@ -1,0 +1,14 @@
+{
+  "name": "buildaitoday",
+  "description": "Les plugins BuildAIToday pour Claude Code.",
+  "owner": {
+    "name": "BuildAIToday"
+  },
+  "plugins": [
+    {
+      "name": "equipe",
+      "source": "./",
+      "description": "Dix-sept agents en français pour indépendants et candidats. Chaque affirmation a sa preuve, rien ne part tout seul."
+    }
+  ]
+}

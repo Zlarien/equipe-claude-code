@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: nino-affiche
+expected_outcome: |
+  Une image 4:5 aux couleurs d'Atelier Clair : un titre très gros, la date (samedi 16 janvier 2027), l'heure et Nantes visibles d'un coup d'œil.
+  Rien des vieilles notes (23 janvier, Rezé, 10 places, gratuit, « places limitées »), aucune adresse ni photo inventée.
+context:
+  scaffold_script: place-files.sh
